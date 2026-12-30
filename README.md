@@ -8,6 +8,16 @@ Data preprocessing and feature engineering on customer records, to prepare them 
 Combine four data sources, clean them, engineer features and save an ML-ready dataset.
 The target is `default_flag` (1 = default, 0 = no default), a binary classification problem.
 
+---
+
+# 🎥 Video Explanation
+
+[![Watch the video](https://img.youtube.com/vi/eyZlsng3d60/hqdefault.jpg)](https://youtu.be/eyZlsng3d60)
+
+**[▶️ Or click here to watch directly](https://youtu.be/eyZlsng3d60)**
+
+---
+
 ## 📁 Project Structure
 ```
 ├── README.md
